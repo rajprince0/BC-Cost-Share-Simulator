@@ -1,0 +1,15 @@
+{
+    "id": "467d17b0-83be-5c1a-a1ae-14b0bac16506",
+    "name": "BCR Cost Share Simulator",
+    "publisher": "Business Central with Raj",
+    "version": "1.0.0.0",
+    "platform": "1.0.0.0",
+    "application": "26.0.0.0",
+    "runtime": "15.0",
+    "idRanges": [
+        {
+            "from": 60000,
+            "to": 80999
+        }
+    ]
+}
